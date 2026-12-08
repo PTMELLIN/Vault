@@ -29,7 +29,7 @@ status: open
 - [ ] After Thursday rate information send information on Bond Ladder
 - [ ] Review information regarding converting Anne's Roth to Alan
 - [ ] Breakdown Alan's spreadsheet to their true LPL counterparts
-- [ ] Institute Option 1 on the joint account (MD Muni) for the 60K tax loss and then return to buy back and DCA in with ongoing monthly cashj
+- [ ] Institute Option 1 on the joint account (MD Muni) for the 60K tax loss and then return to buy back and DCA in with ongoing monthly cash
 - [ ] Plan Option 2 for after fed's rate information for confirmation by the lanes
 	- [ ] 60K Bond Ladder
 	- [ ] 60K lump sum into 1919 plan
