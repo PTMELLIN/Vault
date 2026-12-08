@@ -1,5 +1,5 @@
 {
-  "deviceToken": null,
+  "deviceToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhdXRoMC11c2VyaWQiOiJnb29nbGUtb2F1dGgyfDEwMzY5NzE2OTAzNDg5MDAwMDMyNSIsImRldmljZS1kZXNjIjoiYnJvd3Nlci1jaHJvbWUiLCJkZXZpY2UtaWQiOiJlMTdjMDFkNy05YWUwLTQyZWItOWRjOC1jNzY4YWFmYjRiMzYiLCJpYXQiOjE3OTY3NTU3MjMsImlzcyI6InJNIFdlYkFwcCIsImp0aSI6ImNrMHRTaC9VZzkwPSIsIm5iZiI6MTc5Njc1NTcyMywic3ViIjoick0gRGV2aWNlIFRva2VuIn0.XUathWf6Z2LcaZ88QpAkhCsWA27S9IlCH8oZgeQKkXs",
   "primaryTransport": "cloud",
   "fallbackTransport": null,
   "ssh": {
@@ -33,19 +33,22 @@
   },
   "tagFolderMap": {},
   "syncIndex": {
-    "rootHash": null,
+    "rootHash": "70b6c5975d241770024a17f812ed157bb4ce111e19b038733501cbf8aecd5fe2",
+    "mappings": "3:[]",
     "rows": {}
   },
-  "ocrBackend": "ollama",
-  "llmProviders": {},
+  "ocrBackend": "off",
+  "llmProviders": {
+    "off": {}
+  },
   "ocrUnavailableNoticeShown": false,
-  "legacyOcrLossesMarked": false,
+  "legacyOcrLossesMarked": true,
   "autoSync": {
     "enabled": false,
     "intervalHours": 6,
     "autoTranscribeMetered": false
   },
-  "lastSyncAt": null,
+  "lastSyncAt": "2026-12-08T18:50:59.195Z",
   "attachmentsFolder": "tagged-sync/attachments",
   "marginNotes": false,
   "frontmatter": false,
@@ -63,5 +66,10 @@
     "push": false,
     "tokenSecret": null
   },
-  "readwiseBooks": {}
+  "readwiseBooks": {},
+  "marginNotesSynced": false,
+  "zoteroSwitchesSynced": {
+    "writeText": true,
+    "addRender": false
+  }
 }
