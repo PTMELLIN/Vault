@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Welcome.md",
+                "file": "Apps/Launcher - Tray Launcher.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Welcome"
+              "title": "Launcher - Tray Launcher"
             }
           }
         ]
@@ -188,6 +188,7 @@
   },
   "active": "ca64ee9385c73969",
   "lastOpenFiles": [
+    "Welcome.md",
     "README.md",
     "LPL Assistant/Branch Office Security Policy Summary.md",
     "Notes/Untitled.canvas",
@@ -223,7 +224,6 @@
     "Apps/Tracking - Tracker.md",
     "Apps/Tests - Diagnostic scripts.md",
     "Apps/Script runner - Claude Script Runner.md",
-    "Apps/Review the subfolders to see the various Python projects and report.md",
-    "Apps/Reference/Ref - Salesforce.md"
+    "Apps/Review the subfolders to see the various Python projects and report.md"
   ]
 }
