@@ -28,14 +28,33 @@
     "tablet": "auto",
     "textSize": "normal",
     "toolbarRight": false,
-    "tabletSeen": null,
-    "tabletSeenAt": null
+    "tabletSeen": "rm12",
+    "tabletSeenAt": "2026-12-08T18:50:39.281Z"
   },
-  "tagFolderMap": {},
+  "tagFolderMap": {
+    "lpl": "LPL Assistant"
+  },
   "syncIndex": {
     "rootHash": "70b6c5975d241770024a17f812ed157bb4ce111e19b038733501cbf8aecd5fe2",
-    "mappings": "3:[]",
-    "rows": {}
+    "mappings": "3:[[\"lpl\",\"LPL Assistant\"]]",
+    "rows": {
+      "f00db3ee-1b86-47e6-81c3-268b5a2d4495:205ecc58-f556-4273-9a66-e68374ce9f95:lpl": {
+        "syncKey": "f00db3ee-1b86-47e6-81c3-268b5a2d4495:205ecc58-f556-4273-9a66-e68374ce9f95:lpl",
+        "docId": "f00db3ee-1b86-47e6-81c3-268b5a2d4495",
+        "pageId": "205ecc58-f556-4273-9a66-e68374ce9f95",
+        "tag": "lpl",
+        "entryHash": "1c9b796a64cc5e06aba0e663829ba6ed19939d04392f3419f965ee96d91a45f4",
+        "pageHash": "aabb393c187720ae2103f6fe5f0e83c938260be43b0d3762731353fdb48da74d",
+        "notePath": "LPL Assistant/Lpl — Page 1.md",
+        "status": "active",
+        "syncedAt": "2026-12-08T18:57:21.395Z",
+        "renderVersion": 33,
+        "blockHash": "0c32fb37",
+        "highlightCount": 0,
+        "noteId": "32a06b64-b8ab-4051-9963-79f44adfcf53",
+        "folder": "LPL Assistant"
+      }
+    }
   },
   "ocrBackend": "off",
   "llmProviders": {
@@ -48,7 +67,7 @@
     "intervalHours": 6,
     "autoTranscribeMetered": false
   },
-  "lastSyncAt": "2026-12-08T18:50:59.195Z",
+  "lastSyncAt": "2026-12-08T18:57:21.445Z",
   "attachmentsFolder": "tagged-sync/attachments",
   "marginNotes": false,
   "frontmatter": false,
