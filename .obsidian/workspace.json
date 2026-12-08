@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "LPL Assistant/Branch Office Security Policy Summary.md",
+                "file": "Welcome.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Branch Office Security Policy Summary"
+              "title": "Welcome"
             }
           }
         ]
@@ -188,8 +188,9 @@
   },
   "active": "ca64ee9385c73969",
   "lastOpenFiles": [
-    "Notes/Untitled.canvas",
+    "README.md",
     "LPL Assistant/Branch Office Security Policy Summary.md",
+    "Notes/Untitled.canvas",
     "Notes/Review the subfolders to see the various Python projects and report.md",
     "Tracker Notes/Work/Task 3 - Metrics.md",
     "Tracker Notes/Work/Task 29 - Review Datawork impage pull.md",
