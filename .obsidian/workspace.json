@@ -213,6 +213,8 @@
   },
   "active": "7f5a78e0124ec234",
   "lastOpenFiles": [
+    "Templates/Untitled.md",
+    "Templates/Template - Tracker Inbound.md",
     "Templates/Template - Contact.md",
     "Templates/Template - Company.md",
     "Templates/99 Template - App Note.md",
@@ -244,8 +246,6 @@
     "ChatGPT_MD",
     "local llm.md",
     "Tracking - Tracker.md",
-    "Tests - Diagnostic scripts.md",
-    "Script runner - Claude Script Runner.md",
-    "Older - Archive.md"
+    "Tests - Diagnostic scripts.md"
   ]
 }
