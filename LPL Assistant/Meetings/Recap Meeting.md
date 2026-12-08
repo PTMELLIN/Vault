@@ -27,7 +27,15 @@ status: open
 ## Action Items (Advisor / Team)
 - [ ] Send $1,500 to World Central Kitchen
 - [ ] After Thursday rate information send information on Bond Ladder
-- [ ] 
+- [ ] Review information regarding converting Anne's Roth to Alan
+- [ ] Breakdown Alan's spreadsheet to their true LPL counterparts
+- [ ] Institute Option 1 on the joint account (MD Muni) for the 60K tax loss and then return to buy back and DCA in with ongoing monthly cashj
+- [ ] Plan Option 2 for after fed's rate information for confirmation by the lanes
+	- [ ] 60K Bond Ladder
+	- [ ] 60K lump sum into 1919 plan
+	- [ ] 60 k for monthly DCA into 1919 @ 5k per month
+	- [ ] Pre an alternative to 1919 with lower Nvidea holding, more focused in biotech
+- [ ] Option 3 Mirror Anne's plans to Alans, as part of Roth conversion but at that amount to option #2
 
 
 ## Homework (Client)
@@ -38,3 +46,4 @@ status: open
 - [ ] Speak to Justin regarding his financial planning needs
 - [ ] Decide in 2027 for aging in place plan
 - [ ] Review proposed options on Anne's RMD to become cash or increase DCA investing
+- [ ] Start to consider Philanthropic goals to use with the RMD's of both parties to setup goals for the ~50K of distributions 
