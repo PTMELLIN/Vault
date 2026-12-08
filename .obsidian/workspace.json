@@ -11,10 +11,14 @@
             "id": "ca64ee9385c73969",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "LPL Assistant/Lpl — Page 1.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "Lpl — Page 1"
             }
           }
         ]
