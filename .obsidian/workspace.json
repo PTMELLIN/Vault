@@ -1,54 +1,14 @@
 {
   "main": {
-    "id": "6123edd9d1003cd6",
+    "id": "4cbe2a35793ed8c4",
     "type": "split",
     "children": [
       {
-        "id": "ad054fea576b4065",
+        "id": "2e68ccc1c28fe6ec",
         "type": "tabs",
         "children": [
           {
-            "id": "3cd8645caebd4fda",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Tracker Inbox/Start Here.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Start Here"
-            }
-          },
-          {
-            "id": "69a5b07e68639856",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "file:e:/Desktop/obsidian-adoption-use-cases-guide.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "obsidian-adoption-use-cases-guide"
-            }
-          },
-          {
-            "id": "286e3dddfc404dda",
-            "type": "leaf",
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "LPL Assistant/Branch Office Security Policy.pdf"
-              },
-              "icon": "lucide-file-text",
-              "title": "Branch Office Security Policy"
-            }
-          },
-          {
-            "id": "7f5a78e0124ec234",
+            "id": "ca64ee9385c73969",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -61,22 +21,21 @@
               "title": "Lpl — Page 1"
             }
           }
-        ],
-        "currentTab": 3
+        ]
       }
     ],
     "direction": "vertical"
   },
   "left": {
-    "id": "087051e7432cfa34",
+    "id": "731a4733af08f3a9",
     "type": "split",
     "children": [
       {
-        "id": "27d7681b4123e95c",
+        "id": "42d98835121d5f63",
         "type": "tabs",
         "children": [
           {
-            "id": "a9828423e8ac8b5d",
+            "id": "04e44f5f86a3110a",
             "type": "leaf",
             "state": {
               "type": "file-explorer",
@@ -91,7 +50,7 @@
             }
           },
           {
-            "id": "e826bd63a90e6b34",
+            "id": "c17a2786e390741e",
             "type": "leaf",
             "state": {
               "type": "search",
@@ -99,16 +58,16 @@
                 "query": "",
                 "matchingCase": false,
                 "explainSearch": false,
-                "collapseAll": true,
-                "extraContext": true,
-                "sortOrder": "byModifiedTime"
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
               },
               "icon": "lucide-search",
               "title": "Search"
             }
           },
           {
-            "id": "d972aac9034c24d9",
+            "id": "7dbdcdcb51dabc8d",
             "type": "leaf",
             "state": {
               "type": "bookmarks",
@@ -124,23 +83,22 @@
       }
     ],
     "direction": "horizontal",
-    "width": 624
+    "width": 300
   },
   "right": {
-    "id": "f71b7cd716a0f959",
+    "id": "0e04f8543a319f26",
     "type": "split",
     "children": [
       {
-        "id": "71ff58349aa7e32c",
+        "id": "715a17aaa6dea88a",
         "type": "tabs",
         "children": [
           {
-            "id": "25edf2e07101c645",
+            "id": "2b9c35d1a0779a45",
             "type": "leaf",
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Review the subfolders to see the various Python projects and report.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -154,12 +112,11 @@
             }
           },
           {
-            "id": "4ab2859d38000efa",
+            "id": "ed157a2f980e760e",
             "type": "leaf",
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "LPL Assistant/Branch Office Security Policy Summary.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -168,7 +125,7 @@
             }
           },
           {
-            "id": "4260f071bfef9755",
+            "id": "ef4c280804fc80fb",
             "type": "leaf",
             "state": {
               "type": "tag",
@@ -183,7 +140,7 @@
             }
           },
           {
-            "id": "dbbe52216867013c",
+            "id": "5c6e89b18c9eed8d",
             "type": "leaf",
             "state": {
               "type": "all-properties",
@@ -197,12 +154,11 @@
             }
           },
           {
-            "id": "5add3ef2f58c8607",
+            "id": "a83527513590313b",
             "type": "leaf",
             "state": {
               "type": "outline",
               "state": {
-                "file": "LPL Assistant/Branch Office Security Policy Summary.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -212,7 +168,7 @@
             }
           },
           {
-            "id": "18d694b6df5bb2e0",
+            "id": "65abd14c6717f3fc",
             "type": "leaf",
             "state": {
               "type": "calendar",
@@ -220,26 +176,18 @@
               "icon": "calendar-with-checkmark",
               "title": "Calendar"
             }
-          },
-          {
-            "id": "68d783ea18e81837",
-            "type": "leaf",
-            "state": {
-              "type": "local-vault-agent-view",
-              "state": {},
-              "icon": "bot",
-              "title": "Local Vault Agent"
-            }
           }
-        ],
-        "currentTab": 6
+        ]
       }
     ],
     "direction": "horizontal",
-    "width": 364
+    "width": 300,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
+      "local-vault-agent:Open Local Vault Agent": false,
+      "easy-git-sync:Syncing with PTMELLIN/Vault on GitHub": false,
       "switcher:Open quick switcher": false,
       "graph:Open graph view": false,
       "canvas:Create new canvas": false,
@@ -247,46 +195,47 @@
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
       "bases:Create new base": false,
-      "local-vault-agent:Open Local Vault Agent": false,
-      "easy-git:Easy Git: sync menu": false,
-      "easy-git-sync:Not connected": false
+      "audio-recorder:Start/stop recording": false
     }
   },
-  "active": "7f5a78e0124ec234",
+  "active": "ca64ee9385c73969",
   "lastOpenFiles": [
+    "LPL Assistant/Lpl — Page 1 (lpl).md",
     "LPL Assistant/Lpl — Page 1.md",
-    "LPL Assistant/Lpl — Page 1.md",
-    "LPL Assistant/Branch Office Security Policy Summary.md",
     "tagged-sync/attachments/f00db3ee-1b86-47e6-81c3-268b5a2d4495-205ecc58-f556-4273-9a66-e68374ce9f95.pdf",
     "tagged-sync/attachments",
     "tagged-sync",
     "Notes/Lane.md",
+    "LPL Assistant/Branch Office Security Policy Summary.md",
+    "Apps/Launcher - Tray Launcher.md",
+    "LPL Assistant/Meeting Recordings",
     "Welcome.md",
-    "LPL Assistant/Untitled.md",
-    "LPL Assistant/Branch Office Security Policy.pdf",
-    "AGENT.md",
-    "00 App Index.md",
-    "LPL Assistant",
-    "file:e:/Desktop/obsidian-local-ai-setup-guide.md",
-    "file:e:/Desktop/obsidian-adoption-use-cases-guide.md",
-    "Tracker Inbox/Start Here.md",
-    "Reference/Ref - Azure DevOps.md",
-    "Tracker Notes/Work/Task 3 - Metrics.md",
-    "Reference/Ref - Salesforce.md",
-    "Prompts/Starter Prompts/00 README.md",
-    "Reference/Ref - Data dictionary ERD.md",
-    "Notes/Review the subfolders to see the various Python projects and report.md",
+    "README.md",
     "Notes/Untitled.canvas",
-    "chatg.md",
-    "ChatGPT_MD/agents",
-    "ChatGPT_MD",
-    "local llm.md",
-    "Tracking - Tracker.md",
-    "Tests - Diagnostic scripts.md",
-    "Script runner - Claude Script Runner.md",
-    "Older - Archive.md",
-    "Prompts - Project context.md",
-    "Future potential changes to projects.md",
-    "Planning/Plan - Tracker.md"
+    "Notes/Review the subfolders to see the various Python projects and report.md",
+    "Tracker Notes/Work/Task 3 - Metrics.md",
+    "Tracker Notes/Work/Task 29 - Review Datawork impage pull.md",
+    "Tracker Notes/Work",
+    "Tracker Notes/Weekly review 2026-12-03 Work.md",
+    "Tracker Notes",
+    "Tracker Inbox/Start Here.md",
+    "Tracker Inbox",
+    "Templates/Template - Tracker Inbound.md",
+    "Templates/Template - Interview.md",
+    "Templates/Template - Contact.md",
+    "Templates/Template - Company.md",
+    "Templates/99 Template - App Note.md",
+    "Templates",
+    "Scans/Scan - Port references in code 2026-12-02.md",
+    "Scans",
+    "LPL Assistant/Branch Office Security Policy.pdf",
+    "Career/Resume Master.md",
+    "Career/Pipeline.md",
+    "Career/Outreach Log.md",
+    "Career/Job Search Plan.md",
+    "Career/Interview Log.md",
+    "Career/Contacts/Contacts Index.md",
+    "Career/Companies/Companies Index.md",
+    "Career/00 Career Home.md"
   ]
 }
