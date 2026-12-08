@@ -59,7 +59,7 @@
   "ocrBackend": "ollama",
   "llmProviders": {
     "ollama": {
-      "model": "gemma4:12b"
+      "model": "qwen3-vl"
     }
   },
   "ocrUnavailableNoticeShown": false,

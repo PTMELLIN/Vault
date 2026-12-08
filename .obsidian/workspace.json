@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Templates/Financial Meeting recap.md",
-                "mode": "preview",
+                "file": "LPL Assistant/Meetings/Recap Meeting.md",
+                "mode": "source",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "Financial Meeting recap"
+              "title": "Recap Meeting"
             }
           }
         ]
@@ -213,13 +213,14 @@
   },
   "active": "7f5a78e0124ec234",
   "lastOpenFiles": [
-    "Templates/Template - Tracker Inbound.md",
+    "LPL Assistant/Lpl — Page 1.md",
+    "LPL Assistant/Meetings/Recap Meeting.md",
+    "LPL Assistant/Meetings",
     "Templates/Financial Meeting recap.md",
+    "Templates/Template - Tracker Inbound.md",
     "Templates/Template - Contact.md",
     "Templates/Template - Company.md",
     "Templates/99 Template - App Note.md",
-    "LPL Assistant/Lpl — Page 1.md",
-    "LPL Assistant/Lpl — Page 1.md",
     "LPL Assistant/Branch Office Security Policy Summary.md",
     "tagged-sync/attachments/f00db3ee-1b86-47e6-81c3-268b5a2d4495-205ecc58-f556-4273-9a66-e68374ce9f95.pdf",
     "tagged-sync/attachments",
@@ -245,7 +246,6 @@
     "ChatGPT_MD/agents",
     "ChatGPT_MD",
     "local llm.md",
-    "Tracking - Tracker.md",
-    "Tests - Diagnostic scripts.md"
+    "Tracking - Tracker.md"
   ]
 }
