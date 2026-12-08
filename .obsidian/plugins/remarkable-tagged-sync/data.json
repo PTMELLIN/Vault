@@ -58,7 +58,9 @@
   },
   "ocrBackend": "ollama",
   "llmProviders": {
-    "ollama": {}
+    "ollama": {
+      "model": "gemma4:12b"
+    }
   },
   "ocrUnavailableNoticeShown": false,
   "legacyOcrLossesMarked": true,
