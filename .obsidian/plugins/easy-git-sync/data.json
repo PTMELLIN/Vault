@@ -1,0 +1,5 @@
+{
+  "syncAfterEdit": 30,
+  "checkInterval": 60,
+  "conflicts": "newest"
+}
