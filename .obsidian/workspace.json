@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "LPL Assistant/Meetings/Recap Meeting.md",
-                "mode": "source",
+                "file": "LPL Assistant/Lpl — Page 1.md",
+                "mode": "preview",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "Recap Meeting"
+              "title": "Lpl — Page 1"
             }
           }
         ]
@@ -214,8 +214,9 @@
   },
   "active": "7f5a78e0124ec234",
   "lastOpenFiles": [
-    "LPL Assistant/Lpl — Page 1.md",
     "LPL Assistant/Meetings/Recap Meeting.md",
+    "README.md",
+    "LPL Assistant/Lpl — Page 1.md",
     "LPL Assistant/Meetings",
     "Templates/Financial Meeting recap.md",
     "Templates/Template - Tracker Inbound.md",
