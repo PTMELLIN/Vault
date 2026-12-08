@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Notes/Untitled.md",
+                "file": "Notes/Lane.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Untitled"
+              "title": "Lane"
             }
           }
         ]
@@ -190,7 +190,7 @@
   "active": "ca64ee9385c73969",
   "lastOpenFiles": [
     "LPL Assistant/Branch Office Security Policy Summary.md",
-    "Notes/Untitled.md",
+    "Notes/Lane.md",
     "Apps/Launcher - Tray Launcher.md",
     "LPL Assistant/Meeting Recordings",
     "Welcome.md",
