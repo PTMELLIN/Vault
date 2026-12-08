@@ -2,16 +2,16 @@
 tags:
   - meeting-recap
   - financial-planning
-client: "[[Client Name]]"
-date: <% tp.date.now("YYYY-MM-DD") %>
-meeting_type: Discovery # Options: Discovery, Annual Review, Planning, Ad Hoc
+client: Anne and Alan Lane
+date: 2026-12-8
+meeting_type: Monthly
 attendees:
   - 
-next_meeting: 
+next_meeting:
 status: open
 ---
 
-# Meeting Recap: [[Client Name]]
+# Meeting Recap: [[Anne and Alan Lane]]
 
 > [!info] Meeting Details
 > - **Date:** `= this.date`
@@ -22,7 +22,7 @@ status: open
 ## Meeting Notes
 
 ### Purpose & Highlights
-- 
+- General Review and Homework settings
 
 ### Updates & Decisions
 - **Life, Income, or Goal Changes:** 
@@ -37,7 +37,11 @@ status: open
 ## Action Items (Advisor / Team)
 - [ ] [Specific task] 📅 YYYY-MM-DD
 - [ ] [Specific task] 📅 YYYY-MM-DD
+- [ ] [Specific task] 📅 YYYY-MM-DD
+- [ ] [Specific task] 📅 YYYY-MM-DD
+- [ ] [Specific task] 📅 YYYY-MM-DD
 
 ## Homework (Client)
-- [ ] [Document to gather, account check, or decision to make] 📅 YYYY-MM-DD
-- [ ] [Document to gather, account check, or decision to make] 📅 YYYY-MM-DD
+- [ ] Obtain 529 Plan information and forward for review📅 YYYY-MM-DD
+- [ ] Review potential options for next steps with unused funds
+- [ ] Review plan documentation
