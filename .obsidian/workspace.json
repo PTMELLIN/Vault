@@ -1,37 +1,82 @@
 {
   "main": {
-    "id": "4cbe2a35793ed8c4",
+    "id": "6123edd9d1003cd6",
     "type": "split",
     "children": [
       {
-        "id": "f520dd5fc8dd2b5f",
+        "id": "ad054fea576b4065",
         "type": "tabs",
         "children": [
           {
-            "id": "11d624017127caba",
+            "id": "3cd8645caebd4fda",
             "type": "leaf",
             "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Graph view"
+              "type": "markdown",
+              "state": {
+                "file": "Tracker Inbox/Start Here.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Start Here"
+            }
+          },
+          {
+            "id": "69a5b07e68639856",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "file:e:/Desktop/obsidian-adoption-use-cases-guide.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "obsidian-adoption-use-cases-guide"
+            }
+          },
+          {
+            "id": "286e3dddfc404dda",
+            "type": "leaf",
+            "state": {
+              "type": "pdf",
+              "state": {
+                "file": "LPL Assistant/Branch Office Security Policy.pdf"
+              },
+              "icon": "lucide-file-text",
+              "title": "Branch Office Security Policy"
+            }
+          },
+          {
+            "id": "7f5a78e0124ec234",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "LPL Assistant/Branch Office Security Policy Summary.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Branch Office Security Policy Summary"
             }
           }
-        ]
+        ],
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
   },
   "left": {
-    "id": "731a4733af08f3a9",
+    "id": "087051e7432cfa34",
     "type": "split",
     "children": [
       {
-        "id": "42d98835121d5f63",
+        "id": "27d7681b4123e95c",
         "type": "tabs",
         "children": [
           {
-            "id": "04e44f5f86a3110a",
+            "id": "a9828423e8ac8b5d",
             "type": "leaf",
             "state": {
               "type": "file-explorer",
@@ -46,7 +91,7 @@
             }
           },
           {
-            "id": "c17a2786e390741e",
+            "id": "e826bd63a90e6b34",
             "type": "leaf",
             "state": {
               "type": "search",
@@ -54,16 +99,16 @@
                 "query": "",
                 "matchingCase": false,
                 "explainSearch": false,
-                "collapseAll": false,
-                "extraContext": false,
-                "sortOrder": "alphabetical"
+                "collapseAll": true,
+                "extraContext": true,
+                "sortOrder": "byModifiedTime"
               },
               "icon": "lucide-search",
               "title": "Search"
             }
           },
           {
-            "id": "7dbdcdcb51dabc8d",
+            "id": "d972aac9034c24d9",
             "type": "leaf",
             "state": {
               "type": "bookmarks",
@@ -79,23 +124,24 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
+    "width": 624,
     "collapsed": true
   },
   "right": {
-    "id": "0e04f8543a319f26",
+    "id": "f71b7cd716a0f959",
     "type": "split",
     "children": [
       {
-        "id": "715a17aaa6dea88a",
+        "id": "71ff58349aa7e32c",
         "type": "tabs",
         "children": [
           {
-            "id": "2b9c35d1a0779a45",
+            "id": "25edf2e07101c645",
             "type": "leaf",
             "state": {
               "type": "backlink",
               "state": {
+                "file": "Review the subfolders to see the various Python projects and report.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -109,11 +155,12 @@
             }
           },
           {
-            "id": "ed157a2f980e760e",
+            "id": "4ab2859d38000efa",
             "type": "leaf",
             "state": {
               "type": "outgoing-link",
               "state": {
+                "file": "LPL Assistant/Branch Office Security Policy Summary.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -122,7 +169,7 @@
             }
           },
           {
-            "id": "ef4c280804fc80fb",
+            "id": "4260f071bfef9755",
             "type": "leaf",
             "state": {
               "type": "tag",
@@ -137,7 +184,7 @@
             }
           },
           {
-            "id": "5c6e89b18c9eed8d",
+            "id": "dbbe52216867013c",
             "type": "leaf",
             "state": {
               "type": "all-properties",
@@ -151,11 +198,12 @@
             }
           },
           {
-            "id": "a83527513590313b",
+            "id": "5add3ef2f58c8607",
             "type": "leaf",
             "state": {
               "type": "outline",
               "state": {
+                "file": "LPL Assistant/Branch Office Security Policy Summary.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -163,12 +211,33 @@
               "icon": "lucide-list",
               "title": "Outline"
             }
+          },
+          {
+            "id": "18d694b6df5bb2e0",
+            "type": "leaf",
+            "state": {
+              "type": "calendar",
+              "state": {},
+              "icon": "calendar-with-checkmark",
+              "title": "Calendar"
+            }
+          },
+          {
+            "id": "68d783ea18e81837",
+            "type": "leaf",
+            "state": {
+              "type": "local-vault-agent-view",
+              "state": {},
+              "icon": "bot",
+              "title": "Local Vault Agent"
+            }
           }
-        ]
+        ],
+        "currentTab": 6
       }
     ],
     "direction": "horizontal",
-    "width": 300,
+    "width": 364,
     "collapsed": true
   },
   "left-ribbon": {
@@ -179,11 +248,41 @@
       "daily-notes:Open today's daily note": false,
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
-      "bases:Create new base": false
+      "bases:Create new base": false,
+      "local-vault-agent:Open Local Vault Agent": false
     }
   },
-  "active": "11d624017127caba",
+  "active": "7f5a78e0124ec234",
   "lastOpenFiles": [
-    "Welcome.md"
+    "LPL Assistant/Untitled.md",
+    "LPL Assistant/Branch Office Security Policy Summary.md",
+    "LPL Assistant/Branch Office Security Policy.pdf",
+    "AGENT.md",
+    "00 App Index.md",
+    "LPL Assistant",
+    "file:e:/Desktop/obsidian-local-ai-setup-guide.md",
+    "file:e:/Desktop/obsidian-adoption-use-cases-guide.md",
+    "Tracker Inbox/Start Here.md",
+    "Reference/Ref - Azure DevOps.md",
+    "Tracker Notes/Work/Task 3 - Metrics.md",
+    "Reference/Ref - Salesforce.md",
+    "Prompts/Starter Prompts/00 README.md",
+    "Reference/Ref - Data dictionary ERD.md",
+    "Notes/Review the subfolders to see the various Python projects and report.md",
+    "Notes/Untitled.canvas",
+    "chatg.md",
+    "ChatGPT_MD/agents",
+    "ChatGPT_MD",
+    "local llm.md",
+    "Tracking - Tracker.md",
+    "Tests - Diagnostic scripts.md",
+    "Script runner - Claude Script Runner.md",
+    "Older - Archive.md",
+    "Prompts - Project context.md",
+    "Future potential changes to projects.md",
+    "Planning/Plan - Tracker.md",
+    "Tracker Notes/Weekly review 2026-12-03 Work.md",
+    "Prompts/Starter Prompts/03 Sprint Dashboard.md",
+    "Build Launcher.md"
   ]
 }

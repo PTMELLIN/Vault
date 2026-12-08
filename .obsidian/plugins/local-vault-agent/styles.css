@@ -1,0 +1,949 @@
+/* Local Vault Agent */
+
+.lva-root {
+	display: flex;
+	flex-direction: column;
+	height: 100%;
+	padding: 0;
+}
+
+.lva-header {
+	display: flex;
+	align-items: center;
+	gap: 6px;
+	padding: 6px 8px;
+	border-bottom: 1px solid var(--background-modifier-border);
+}
+
+.lva-model-select {
+	flex: 1;
+	min-width: 0;
+	font-size: var(--font-ui-small);
+}
+
+.lva-icon-btn {
+	flex: none;
+}
+
+.lva-messages {
+	flex: 1;
+	overflow-y: auto;
+	padding: 10px 8px;
+	display: flex;
+	flex-direction: column;
+	gap: 10px;
+}
+
+.lva-welcome {
+	color: var(--text-muted);
+	font-size: var(--font-ui-small);
+	padding: 8px 4px;
+}
+
+.lva-suggestions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 6px;
+	margin-top: 8px;
+}
+
+.lva-chip {
+	font-size: var(--font-ui-smaller);
+	padding: 4px 10px;
+	border-radius: 999px;
+	background: var(--background-secondary);
+	cursor: pointer;
+}
+
+.lva-msg {
+	display: flex;
+	flex-direction: column;
+	gap: 6px;
+	max-width: 100%;
+}
+
+.lva-user {
+	align-items: flex-end;
+}
+
+.lva-user .lva-bubble {
+	background: var(--interactive-accent);
+	color: var(--text-on-accent);
+	white-space: pre-wrap;
+	max-width: 90%;
+}
+
+.lva-bubble {
+	padding: 8px 12px;
+	border-radius: var(--radius-m);
+	background: var(--background-secondary);
+	font-size: var(--font-ui-small);
+	line-height: 1.5;
+	overflow-wrap: anywhere;
+}
+
+.lva-markdown p:first-child {
+	margin-top: 0;
+}
+.lva-markdown p:last-child {
+	margin-bottom: 0;
+}
+.lva-markdown pre {
+	white-space: pre-wrap;
+}
+
+.lva-streaming {
+	min-height: 1.5em;
+}
+.lva-streaming::after {
+	content: "▍";
+	animation: lva-blink 1s steps(2) infinite;
+	color: var(--text-muted);
+}
+@keyframes lva-blink {
+	to {
+		visibility: hidden;
+	}
+}
+
+.lva-error .lva-bubble {
+	background: var(--background-modifier-error);
+	color: var(--text-on-accent);
+}
+
+.lva-note {
+	color: var(--text-muted);
+	font-size: var(--font-ui-smaller);
+	text-align: center;
+}
+
+.lva-thinking,
+.lva-tool {
+	font-size: var(--font-ui-smaller);
+	border: 1px solid var(--background-modifier-border);
+	border-radius: var(--radius-s);
+	padding: 4px 8px;
+	background: var(--background-primary);
+}
+
+.lva-thinking summary,
+.lva-tool summary {
+	cursor: pointer;
+	color: var(--text-muted);
+	display: flex;
+	align-items: center;
+	gap: 6px;
+	list-style: none;
+}
+.lva-thinking summary::-webkit-details-marker,
+.lva-tool summary::-webkit-details-marker {
+	display: none;
+}
+
+.lva-thinking-body {
+	white-space: pre-wrap;
+	color: var(--text-faint);
+	margin-top: 6px;
+	max-height: 240px;
+	overflow-y: auto;
+	font-style: italic;
+}
+
+.lva-tool-icon {
+	display: inline-flex;
+}
+.lva-tool-icon svg {
+	width: 14px;
+	height: 14px;
+}
+.lva-tool-name {
+	font-family: var(--font-monospace);
+	color: var(--text-normal);
+}
+.lva-tool-args {
+	color: var(--text-faint);
+	overflow: hidden;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+}
+.lva-tool-running summary::after {
+	content: "…";
+	margin-left: auto;
+	color: var(--text-accent);
+}
+.lva-tool-ok .lva-tool-icon {
+	color: var(--color-green);
+}
+.lva-tool-error .lva-tool-icon {
+	color: var(--color-red);
+}
+/* A call the turn was stopped in: neither done nor failed (seen in a restored chat) */
+.lva-tool-unfinished .lva-tool-icon {
+	color: var(--text-faint);
+}
+
+.lva-tool-body {
+	margin-top: 6px;
+	display: flex;
+	flex-direction: column;
+	gap: 4px;
+}
+.lva-tool-pre {
+	margin: 0;
+	padding: 6px;
+	font-size: var(--font-ui-smaller);
+	white-space: pre-wrap;
+	max-height: 260px;
+	overflow: auto;
+	background: var(--background-secondary);
+	border-radius: var(--radius-s);
+}
+
+/* "Found in your notes": the passages the plugin found itself, each a card that opens its note */
+.lva-found {
+	display: flex;
+	flex-direction: column;
+	gap: 6px;
+	font-size: var(--font-ui-smaller);
+}
+.lva-found-head {
+	display: flex;
+	align-items: center;
+	flex-wrap: wrap;
+	gap: 6px;
+	color: var(--text-muted);
+}
+.lva-found-icon {
+	display: inline-flex;
+}
+.lva-found-icon svg {
+	width: 14px;
+	height: 14px;
+}
+.lva-found-title {
+	color: var(--text-normal);
+	font-weight: var(--font-semibold);
+}
+.lva-found-kind {
+	color: var(--text-faint);
+}
+/* "That's enough": quiet, at the end of the line */
+.lva-found-enough {
+	margin-left: auto;
+	height: auto;
+	padding: 2px 8px;
+	background: transparent;
+	box-shadow: none;
+	border: 1px solid var(--background-modifier-border);
+	color: var(--text-muted);
+	font-size: var(--font-ui-smaller);
+	cursor: pointer;
+}
+.lva-found-enough:hover {
+	color: var(--text-normal);
+}
+.lva-found-cards {
+	display: flex;
+	flex-direction: column;
+	gap: 4px;
+}
+.lva-found-card {
+	display: block;
+	width: 100%;
+	height: auto;
+	padding: 6px 8px;
+	text-align: left;
+	white-space: normal;
+	background: var(--background-primary);
+	box-shadow: none;
+	border: 1px solid var(--background-modifier-border);
+	border-radius: var(--radius-s);
+	cursor: pointer;
+}
+.lva-found-card:hover {
+	border-color: var(--interactive-accent);
+}
+/* A timestamp in a reply that plays the lecture's recording: reads like a link */
+.lva-timestamp {
+	display: inline;
+	height: auto;
+	padding: 0;
+	margin: 0;
+	font: inherit;
+	color: var(--text-accent);
+	background: none;
+	box-shadow: none;
+	border: none;
+	text-decoration: underline dotted;
+	cursor: pointer;
+}
+.lva-timestamp:hover {
+	color: var(--text-accent-hover);
+	background: none;
+}
+.lva-found-card-top {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 6px;
+	align-items: baseline;
+}
+.lva-found-note {
+	color: var(--text-accent);
+	font-weight: var(--font-semibold);
+}
+.lva-found-heading {
+	color: var(--text-muted);
+}
+/* Two lines of the passage, the rest cut */
+.lva-found-snippet {
+	margin-top: 2px;
+	color: var(--text-muted);
+	display: -webkit-box;
+	-webkit-box-orient: vertical;
+	-webkit-line-clamp: 2;
+	line-clamp: 2;
+	overflow: hidden;
+	overflow-wrap: anywhere;
+}
+.is-mobile .lva-found-enough {
+	min-height: 36px;
+}
+
+/* "Said in your lectures" (/said): a card that opens the lecture note, its time at the top right */
+.lva-said-card {
+	position: relative;
+}
+.lva-said-open .lva-found-card-top {
+	padding-right: 56px;
+}
+.lva-said .lva-found-snippet {
+	-webkit-line-clamp: 4;
+	line-clamp: 4;
+}
+.lva-said-time {
+	position: absolute;
+	top: 6px;
+	right: 8px;
+	color: var(--text-muted);
+	font-size: var(--font-ui-smaller);
+	font-variant-numeric: tabular-nums;
+}
+button.lva-said-play {
+	height: auto;
+	padding: 0 6px;
+	background: transparent;
+	box-shadow: none;
+	border: 1px solid var(--background-modifier-border);
+	color: var(--text-accent);
+	cursor: pointer;
+}
+button.lva-said-play:hover {
+	border-color: var(--interactive-accent);
+}
+.lva-said-more {
+	color: var(--text-muted);
+}
+
+.lva-actions {
+	display: flex;
+	gap: 2px;
+	opacity: 0.5;
+}
+.lva-msg:hover .lva-actions {
+	opacity: 1;
+}
+
+.lva-composer {
+	display: flex;
+	align-items: flex-end;
+	gap: 6px;
+	padding: 8px;
+	border-top: 1px solid var(--background-modifier-border);
+}
+
+.lva-input {
+	flex: 1;
+	resize: none;
+	min-height: 38px;
+	max-height: 220px;
+	field-sizing: content;
+	font-size: var(--font-ui-small);
+	line-height: 1.4;
+}
+
+.lva-send {
+	flex: none;
+	height: 36px;
+	width: 36px;
+	padding: 0;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+}
+.lva-send.lva-stop {
+	background: var(--background-modifier-error);
+}
+
+.lva-status {
+	padding: 2px 10px 6px;
+	font-size: var(--font-ui-smaller);
+	color: var(--text-faint);
+	white-space: nowrap;
+	overflow: hidden;
+	text-overflow: ellipsis;
+}
+
+/* Approval modal */
+
+.lva-approval-modal {
+	width: min(900px, 95vw);
+}
+
+.lva-approval-caution {
+	padding: 8px 10px;
+	margin-bottom: 8px;
+	border-left: 3px solid var(--text-warning);
+	background: var(--background-modifier-hover);
+	border-radius: 4px;
+}
+
+.lva-approval-meta {
+	display: flex;
+	justify-content: space-between;
+	gap: 8px;
+	font-size: var(--font-ui-small);
+	color: var(--text-muted);
+	margin-bottom: 8px;
+}
+.lva-approval-path {
+	font-family: var(--font-monospace);
+}
+.lva-approval-stats {
+	font-family: var(--font-monospace);
+}
+
+.lva-diff {
+	max-height: 60vh;
+	overflow: auto;
+	padding: 0;
+	margin: 0 0 12px;
+	font-size: var(--font-smaller);
+	background: var(--background-primary);
+	border: 1px solid var(--background-modifier-border);
+	border-radius: var(--radius-s);
+}
+.lva-diff-line {
+	display: flex;
+	padding: 0 8px;
+	white-space: pre-wrap;
+	overflow-wrap: anywhere;
+}
+.lva-diff-gutter {
+	flex: none;
+	width: 1.2em;
+	user-select: none;
+	color: var(--text-faint);
+}
+.lva-diff-add {
+	background: rgba(var(--color-green-rgb), 0.15);
+}
+.lva-diff-add .lva-diff-gutter {
+	color: var(--color-green);
+}
+.lva-diff-remove {
+	background: rgba(var(--color-red-rgb), 0.15);
+}
+.lva-diff-remove .lva-diff-gutter {
+	color: var(--color-red);
+}
+
+.lva-approval-buttons {
+	display: flex;
+	justify-content: flex-end;
+	gap: 8px;
+}
+/* The question "approve everything from here on?": its text on a line of its own above the two answers */
+.lva-approval-buttons.lva-approval-confirming {
+	flex-wrap: wrap;
+}
+.lva-approval-confirm {
+	flex-basis: 100%;
+	padding: var(--size-4-2) var(--size-4-3);
+	border-left: 3px solid var(--text-warning);
+	background: var(--background-secondary);
+	border-radius: var(--radius-s);
+}
+
+/* Changes are being written without a diff: said next to the message box for as long as it is so */
+.lva-approve-all,
+.lva-job-bar {
+	display: flex;
+	align-items: center;
+	gap: 6px;
+	padding: 4px 8px;
+	font-size: var(--font-ui-smaller);
+	border-top: 1px solid var(--background-modifier-border);
+	border-left: 3px solid var(--text-warning);
+	background: var(--background-secondary);
+}
+.lva-approve-all-icon,
+.lva-job-bar-icon {
+	flex: none;
+	display: inline-flex;
+	color: var(--text-warning);
+}
+.lva-approve-all-text,
+.lva-job-bar-text {
+	flex: 1;
+	min-width: 0;
+}
+.lva-approve-all .lva-chip,
+.lva-job-bar .lva-chip {
+	flex: none;
+}
+/* A scheduled job is running in the background (same place, calmer colour) */
+.lva-job-bar {
+	border-left-color: var(--interactive-accent);
+}
+.lva-job-bar-icon {
+	color: var(--text-accent);
+}
+
+.lva-settings-textarea {
+	width: 100%;
+	min-width: 300px;
+}
+
+/* Undo button on a tool card whose write was applied */
+.lva-undo-btn {
+	margin-left: auto;
+	font-size: var(--font-ui-smaller);
+	padding: 0 8px;
+	height: 20px;
+	line-height: 20px;
+	border-radius: var(--radius-s);
+	flex-shrink: 0;
+}
+.lva-undo-btn:disabled {
+	opacity: 0.6;
+}
+
+.lva-status.lva-ctx-warn {
+	color: var(--text-warning);
+}
+
+/* Composer completion popup (@ notes, / commands) */
+.lva-composer {
+	position: relative;
+}
+.lva-suggest {
+	position: absolute;
+	left: 0;
+	right: 0;
+	bottom: 100%;
+	margin-bottom: 4px;
+	max-height: 260px;
+	overflow-y: auto;
+	background: var(--background-primary);
+	border: 1px solid var(--background-modifier-border);
+	border-radius: var(--radius-m);
+	box-shadow: var(--shadow-s);
+	z-index: 10;
+	padding: 4px 0;
+}
+.lva-suggest-item {
+	display: flex;
+	gap: 8px;
+	align-items: baseline;
+	padding: 4px 10px;
+	cursor: pointer;
+	font-size: var(--font-ui-small);
+}
+.lva-suggest-item.is-selected,
+.lva-suggest-item:hover {
+	background: var(--background-modifier-hover);
+}
+.lva-suggest-title {
+	font-weight: 500;
+}
+.lva-suggest-detail {
+	color: var(--text-muted);
+	font-size: var(--font-ui-smaller);
+	overflow: hidden;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+}
+.lva-attached {
+	font-size: var(--font-ui-smaller);
+	color: var(--text-muted);
+	margin-top: 2px;
+	text-align: right;
+}
+
+.lva-approval-hint {
+	margin-top: 6px;
+	font-size: var(--font-ui-smaller);
+	color: var(--text-muted);
+	text-align: right;
+}
+.lva-welcome-hint {
+	font-size: var(--font-ui-smaller);
+	color: var(--text-muted);
+}
+
+/* Option dialogs (Process my daily notes, Edit selection, speed test) */
+.lva-options-modal .lva-modal-help {
+	color: var(--text-muted);
+	font-size: var(--font-ui-small);
+	margin: 0 0 var(--size-4-3);
+}
+.lva-options-modal .lva-modal-preview {
+	max-height: 10em;
+	overflow: auto;
+	white-space: pre-wrap;
+	font-size: var(--font-ui-smaller);
+	background: var(--background-secondary);
+	padding: var(--size-4-2);
+	border-radius: var(--radius-s);
+}
+.lva-options-modal .lva-modal-input {
+	width: 100%;
+}
+.lva-options-modal .lva-tune-headline {
+	font-weight: var(--font-semibold);
+	margin: var(--size-4-2) 0;
+}
+.lva-options-modal .lva-tune-lines {
+	font-size: var(--font-ui-small);
+	padding-left: var(--size-4-4);
+}
+.lva-options-modal .lva-tune-lines li {
+	margin-bottom: var(--size-4-1);
+}
+/* "Set up for a slow machine", under the speed test's result */
+.lva-options-modal .lva-slow-setup:not(:empty) {
+	border-top: 1px solid var(--background-modifier-border);
+	padding-top: var(--size-4-2);
+}
+
+.lva-fixes {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 6px;
+}
+.lva-fixes .lva-chip:disabled {
+	opacity: 0.5;
+	cursor: default;
+}
+/* "Don't check these again": quieter than the buttons that fix something */
+.lva-garden-checks {
+	margin-top: var(--size-4-2);
+	align-items: center;
+	color: var(--text-muted);
+	font-size: var(--font-ui-smaller);
+}
+.lva-garden-checks .lva-chip {
+	background: transparent;
+	box-shadow: none;
+	border: 1px solid var(--background-modifier-border);
+	color: var(--text-muted);
+}
+
+/* Voice input (through Lecture Companion) */
+.lva-mic {
+	flex: none;
+	height: 36px;
+	width: 36px;
+	padding: 0;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+}
+.lva-mic.lva-mic-on {
+	color: var(--text-on-accent);
+	background: var(--color-red);
+}
+.lva-mic.lva-mic-busy {
+	opacity: 0.6;
+}
+
+/* Change history */
+.lva-history-modal {
+	width: min(900px, 95vw);
+}
+.lva-history-modal .lva-modal-help {
+	color: var(--text-muted);
+	font-size: var(--font-ui-small);
+}
+.lva-history-row {
+	border-bottom: 1px solid var(--background-modifier-border);
+	padding: var(--size-4-2) 0;
+}
+.lva-history-row.lva-history-undone .lva-history-what {
+	text-decoration: line-through;
+	color: var(--text-muted);
+}
+.lva-history-head {
+	display: flex;
+	align-items: center;
+	gap: var(--size-4-2);
+	flex-wrap: wrap;
+}
+.lva-history-time,
+.lva-history-src {
+	font-size: var(--font-ui-smaller);
+	color: var(--text-faint);
+	white-space: nowrap;
+}
+.lva-history-what {
+	flex: 1 1 200px;
+	min-width: 0;
+	overflow-wrap: anywhere;
+}
+.lva-history-buttons {
+	display: flex;
+	gap: var(--size-4-1);
+	margin-left: auto;
+}
+.lva-history-row .lva-diff {
+	margin-top: var(--size-4-2);
+	max-height: 40vh;
+}
+
+/* Scheduled changes waiting for review */
+.lva-pending-badge {
+	cursor: pointer;
+}
+
+/* Report a problem */
+.lva-report-modal {
+	width: min(820px, 95vw);
+}
+.lva-report-what,
+.lva-report-preview {
+	width: 100%;
+	resize: vertical;
+	margin-bottom: var(--size-4-2);
+}
+.lva-report-preview {
+	font-family: var(--font-monospace);
+	font-size: var(--font-ui-smaller);
+}
+
+/* Setup checklist */
+.lva-setup-step {
+	display: flex;
+	align-items: center;
+	gap: var(--size-4-3);
+	padding: var(--size-4-2) 0;
+	border-bottom: 1px solid var(--background-modifier-border);
+}
+.lva-setup-icon {
+	flex: none;
+	width: 1.5em;
+	text-align: center;
+	font-weight: var(--font-bold);
+}
+.lva-setup-ok .lva-setup-icon {
+	color: var(--text-success);
+}
+.lva-setup-missing .lva-setup-icon {
+	color: var(--text-error);
+}
+.lva-setup-warn .lva-setup-icon {
+	color: var(--text-warning);
+}
+.lva-setup-text {
+	flex: 1;
+	min-width: 0;
+}
+.lva-setup-detail,
+.lva-setup-checking {
+	color: var(--text-muted);
+	font-size: var(--font-ui-small);
+}
+.lva-setup-done {
+	padding: var(--size-4-3) 0;
+	color: var(--text-success);
+}
+.lva-setup-slow-result {
+	padding: var(--size-4-2) 0;
+}
+
+/* First-run actions, survey, error actions */
+.lva-start {
+	margin-top: var(--size-4-2);
+}
+.lva-survey {
+	text-align: left;
+}
+.lva-error .lva-chip {
+	margin-top: var(--size-4-1);
+}
+
+/* Obsidian turns text selection off in its panels. A chat is read and copied from: its text can be selected */
+.lva-bubble,
+.lva-thinking-body,
+.lva-tool-pre,
+.lva-note,
+.lva-stats {
+	-webkit-user-select: text;
+	user-select: text;
+}
+
+/* Pictures pasted or dropped into the message box, waiting for the message */
+.lva-pending {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 6px;
+	padding: 6px 8px 0;
+}
+.lva-pending-image {
+	display: inline-flex;
+	align-items: center;
+	gap: 4px;
+	max-width: 100%;
+	padding: 2px 2px 2px 4px;
+	font-size: var(--font-ui-smaller);
+	border-radius: var(--radius-s);
+	background: var(--background-secondary);
+}
+.lva-pending-image img {
+	width: 32px;
+	height: 32px;
+	object-fit: cover;
+	border-radius: var(--radius-s);
+}
+.lva-pending-name {
+	max-width: 160px;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+}
+.lva-composer.lva-drop {
+	outline: 2px dashed var(--interactive-accent);
+	outline-offset: -4px;
+}
+.lva-attached-images {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: flex-end;
+	gap: 4px;
+}
+.lva-attached-images img {
+	max-width: 120px;
+	max-height: 120px;
+	object-fit: cover;
+	border-radius: var(--radius-s);
+}
+
+/* Messages sent while the model was busy, waiting above the message box */
+.lva-queue {
+	display: flex;
+	flex-direction: column;
+	gap: 2px;
+	padding: 4px 8px;
+	font-size: var(--font-ui-smaller);
+	border-top: 1px solid var(--background-modifier-border);
+	background: var(--background-secondary);
+}
+.lva-queue-hint {
+	color: var(--text-muted);
+}
+.lva-queued {
+	display: flex;
+	align-items: center;
+	gap: 6px;
+}
+.lva-queued-icon {
+	flex: none;
+	display: inline-flex;
+	color: var(--text-muted);
+}
+.lva-queued-text {
+	flex: 1;
+	min-width: 0;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+}
+
+/* Under a finished reply: how long it took and how fast the model was */
+.lva-stats {
+	margin-top: -6px;
+	padding: 0 4px;
+	font-size: var(--font-ui-smaller);
+	color: var(--text-faint);
+}
+
+/* Scrolled up while text arrives: the list stays put and this button goes to the latest */
+.lva-jump-row {
+	position: relative;
+	flex: none;
+	height: 0;
+}
+.lva-jump {
+	position: absolute;
+	right: 12px;
+	bottom: 8px;
+	z-index: 5;
+	display: inline-flex;
+	align-items: center;
+	gap: 4px;
+	height: 26px;
+	padding: 0 10px;
+	font-size: var(--font-ui-smaller);
+	border-radius: 999px;
+	box-shadow: var(--shadow-s);
+}
+.lva-jump-icon {
+	display: inline-flex;
+}
+.lva-jump.lva-jump-new {
+	color: var(--text-on-accent);
+	background: var(--interactive-accent);
+}
+
+/* Read by screen readers, not shown: a reply that finished streaming is announced once from here */
+.lva-sr-only {
+	position: absolute;
+	width: 1px;
+	height: 1px;
+	margin: -1px;
+	padding: 0;
+	overflow: hidden;
+	clip-path: inset(50%);
+	white-space: nowrap;
+	border: 0;
+}
+
+/* Keyboard users: a visible focus ring on everything clickable in the chat and its dialogs */
+.lva-root button:focus-visible,
+.lva-root select:focus-visible,
+.lva-root summary:focus-visible,
+.lva-approval-modal button:focus-visible,
+.lva-diff:focus-visible,
+.lva-history-modal button:focus-visible,
+.lva-options-modal button:focus-visible {
+	outline: 2px solid var(--interactive-accent);
+	outline-offset: 2px;
+}
+
+/* Phones: controls large enough to tap, dialogs the width of the screen */
+.is-mobile .lva-send,
+.is-mobile .lva-mic {
+	height: 44px;
+	width: 44px;
+}
+.is-mobile .lva-chip,
+.is-mobile .lva-jump,
+.is-mobile .lva-undo-btn,
+.is-mobile .lva-icon-btn {
+	min-height: 36px;
+}
+.is-mobile .lva-approval-buttons {
+	flex-wrap: wrap;
+}
+.is-mobile .lva-setup-step {
+	flex-wrap: wrap;
+}

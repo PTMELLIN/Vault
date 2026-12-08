@@ -1,0 +1,1 @@
+{"embeddings":[],"fileIndex":[],"lastIndexed":1796659494823,"version":"3.0","settings":{"provider":"ollama","model":"qwen3:8b","serverAddress":"http://localhost:11434","embeddingServerAddress":"http://localhost:11434","indexPdfAttachments":true,"ocrImageAttachments":false,"ocrScannedPdfAttachments":false}}
