@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "LPL Assistant/Lpl — Page 1.md",
-                "mode": "preview",
+                "file": "LPL Assistant/Meetings/Recap Meeting.md",
+                "mode": "source",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "Lpl — Page 1"
+              "title": "Recap Meeting"
             }
           }
         ]
@@ -208,13 +208,14 @@
       "bases:Create new base": false,
       "local-vault-agent:Open Local Vault Agent": false,
       "easy-git:Easy Git: sync menu": false,
-      "easy-git-sync:Not connected": false
+      "easy-git-sync:Not connected": false,
+      "copy-for-email:Copy for email and chat (selection or note)": false
     }
   },
   "active": "7f5a78e0124ec234",
   "lastOpenFiles": [
-    "LPL Assistant/Meetings/Recap Meeting.md",
     "LPL Assistant/Lpl — Page 1.md",
+    "LPL Assistant/Meetings/Recap Meeting.md",
     "LPL Assistant/Meetings",
     "Templates/Financial Meeting recap.md",
     "Templates/Template - Tracker Inbound.md",

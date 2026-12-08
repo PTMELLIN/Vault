@@ -1,0 +1,24 @@
+/*
+ * copy-for-email: styles for the off-screen render container.
+ *
+ * Static rules live here (the plugin guidelines disallow runtime <style>
+ * injection); only dynamic positioning/sizing stays inline in render.ts.
+ * Everything is scoped under .copy-for-email-offscreen so it can never
+ * affect the rest of the app. Specificity (0,3,0) outweighs the app's
+ * .markdown-preview-view rules without needing !important.
+ */
+
+.copy-for-email-offscreen .copy-for-email-inner.markdown-preview-view.markdown-rendered,
+.copy-for-email-offscreen .copy-for-email-inner.markdown-preview-view,
+.copy-for-email-offscreen .copy-for-email-inner {
+  height: auto;
+  min-height: 0;
+  max-height: none;
+  padding: 0;
+  margin: 0;
+  overflow: visible;
+}
+
+.copy-for-email-offscreen .copy-for-email-inner > :last-child {
+  margin-bottom: 0;
+}

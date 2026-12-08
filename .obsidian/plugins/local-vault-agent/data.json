@@ -7,7 +7,7 @@
   "setupShown": true,
   "survey": "ask",
   "answeredTurns": 4,
-  "model": "qwen3.5:9b",
+  "model": "qwen3-vl:latest",
   "embeddingModel": "nomic-embed-text",
   "semanticSearch": true,
   "numCtx": 16384,

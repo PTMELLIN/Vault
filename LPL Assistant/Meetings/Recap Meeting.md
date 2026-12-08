@@ -14,10 +14,10 @@ status: open
 # Meeting Recap: [[Anne and Alan Lane]]
 
 > [!info] Meeting Details
-> - **Date:** `= this.date`
-> - **Type:** `= this.meeting_type`
-> - **Attendees:** `= this.attendees`
-> - **Next Meeting:** `= this.next_meeting`
+> - **Date:** 12-8-2029
+> - **Type:** General meeting
+> - **Attendees:** Alan and Anne Lane
+> - **Next Meeting:** `TBD
 
 ## Meeting Notes
 
