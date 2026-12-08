@@ -24,24 +24,17 @@ status: open
 ### Purpose & Highlights
 - General Review and Homework settings
 
-### Updates & Decisions
-- **Life, Income, or Goal Changes:** 
-- **Recommendations Made:** 
-- **Accepted / Declined / Tabled:** 
-
-### Open Questions
+## Action Items (Advisor / Team)
+- [ ] Send $1,500 to World Central Kitchen
+- [ ] After Thursday rate information send information on Bond Ladder
 - [ ] 
 
----
-
-## Action Items (Advisor / Team)
-- [ ] [Specific task] 📅 YYYY-MM-DD
-- [ ] [Specific task] 📅 YYYY-MM-DD
-- [ ] [Specific task] 📅 YYYY-MM-DD
-- [ ] [Specific task] 📅 YYYY-MM-DD
-- [ ] [Specific task] 📅 YYYY-MM-DD
 
 ## Homework (Client)
-- [ ] Obtain 529 Plan information and forward for review📅 YYYY-MM-DD
+- [ ] Obtain 529 Plan information and forward for review
 - [ ] Review potential options for next steps with unused funds
 - [ ] Review plan documentation
+- [ ] Review current benificiaries listed for potential changes needed
+- [ ] Speak to Justin regarding his financial planning needs
+- [ ] Decide in 2027 for aging in place plan
+- [ ] Review proposed options on Anne's RMD to become cash or increase DCA investing
