@@ -1,0 +1,210 @@
+{
+  "main": {
+    "id": "1a8cb5b849ef8e3f",
+    "type": "split",
+    "children": [
+      {
+        "id": "020952e602873714",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "e76e02b4f22e2ccc",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "8f488e42145ede22",
+    "type": "mobile-drawer",
+    "children": [
+      {
+        "id": "20ab934b6783ff59",
+        "type": "leaf",
+        "state": {
+          "type": "file-explorer",
+          "state": {
+            "sortOrder": "alphabetical",
+            "autoReveal": false,
+            "showSearch": false,
+            "searchQuery": ""
+          },
+          "icon": "lucide-folder-closed",
+          "title": "Files"
+        }
+      },
+      {
+        "id": "4d98932ab57041d9",
+        "type": "leaf",
+        "state": {
+          "type": "search",
+          "state": {
+            "query": "",
+            "matchingCase": false,
+            "explainSearch": false,
+            "collapseAll": false,
+            "extraContext": false,
+            "sortOrder": "alphabetical"
+          },
+          "icon": "lucide-search",
+          "title": "Search"
+        }
+      },
+      {
+        "id": "22cc57f5f5ae0b2e",
+        "type": "leaf",
+        "state": {
+          "type": "tag",
+          "state": {
+            "sortOrder": "frequency",
+            "useHierarchy": true,
+            "showSearch": false,
+            "searchQuery": ""
+          },
+          "icon": "lucide-tags",
+          "title": "Tags"
+        }
+      },
+      {
+        "id": "390db80f35e95ac3",
+        "type": "leaf",
+        "state": {
+          "type": "all-properties",
+          "state": {
+            "sortOrder": "frequency",
+            "showSearch": false,
+            "searchQuery": ""
+          },
+          "icon": "lucide-archive",
+          "title": "All properties"
+        }
+      },
+      {
+        "id": "646d263d7218fb83",
+        "type": "leaf",
+        "state": {
+          "type": "bookmarks",
+          "state": {
+            "showSearch": false,
+            "searchQuery": ""
+          },
+          "icon": "lucide-bookmark",
+          "title": "Bookmarks"
+        }
+      }
+    ],
+    "currentTab": 0
+  },
+  "right": {
+    "id": "1a0b88d9b69af238",
+    "type": "mobile-drawer",
+    "children": [
+      {
+        "id": "cd59ef783ae7df0d",
+        "type": "leaf",
+        "state": {
+          "type": "backlink",
+          "state": {
+            "collapseAll": false,
+            "extraContext": false,
+            "sortOrder": "alphabetical",
+            "showSearch": false,
+            "searchQuery": "",
+            "backlinkCollapsed": false,
+            "unlinkedCollapsed": true
+          },
+          "icon": "links-coming-in",
+          "title": "Backlinks"
+        }
+      },
+      {
+        "id": "9b8c3844a81a2087",
+        "type": "leaf",
+        "state": {
+          "type": "outgoing-link",
+          "state": {
+            "linksCollapsed": false,
+            "unlinkedCollapsed": true
+          },
+          "icon": "links-going-out",
+          "title": "Outgoing links"
+        }
+      },
+      {
+        "id": "588805e78d3cc1b0",
+        "type": "leaf",
+        "state": {
+          "type": "outline",
+          "state": {
+            "followCursor": false,
+            "showSearch": false,
+            "searchQuery": ""
+          },
+          "icon": "lucide-list",
+          "title": "Outline"
+        }
+      }
+    ],
+    "currentTab": 0
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false,
+      "audio-recorder:Start/stop recording": false,
+      "easy-git-sync:Not connected": false
+    }
+  },
+  "active": "e76e02b4f22e2ccc",
+  "lastOpenFiles": [
+    "Scans/Scan - Port references in code 2026-12-02.md",
+    "Scans",
+    "README.md",
+    "LPL Assistant/Branch Office Security Policy.pdf",
+    "LPL Assistant/Branch Office Security Policy Summary.md",
+    "LPL Assistant",
+    "Career/Resume Master.md",
+    "Career/Pipeline.md",
+    "Career/Outreach Log.md",
+    "Career/Job Search Plan.md",
+    "Career/Interview Log.md",
+    "Career/Contacts/Contacts Index.md",
+    "Career/Contacts",
+    "Career/Companies/Companies Index.md",
+    "Career/Companies",
+    "Career/00 Career Home.md",
+    "Career",
+    "Apps/Tracking - Tracker.md",
+    "Apps/Tests - Diagnostic scripts.md",
+    "Apps/Script runner - Claude Script Runner.md",
+    "Notes/Lane.md",
+    "Notes",
+    "Apps/Review the subfolders to see the various Python projects and report.md",
+    "Apps/Reference/Ref - Salesforce.md",
+    "Apps/Reference/Ref - Records system OCR.md",
+    "Apps/Reference/Ref - Ports and services.md",
+    "Apps/Reference/Ref - Databases.md",
+    "Apps/Reference/Ref - Data dictionary ERD.md",
+    "Apps/Reference/Ref - Cloud Coach.md",
+    "Apps/Reference/Ref - Azure DevOps.md",
+    "Apps/Reference",
+    "Apps/Prompts/Starter Prompts/09 Older Archive.md",
+    "Apps/Prompts/Starter Prompts/08 Tests - Diagnostic Scripts.md",
+    "Apps/Prompts/Starter Prompts/07 Tray Launcher (Launcher).md",
+    "Apps/Prompts/Starter Prompts",
+    "Apps/Prompts"
+  ]
+}
