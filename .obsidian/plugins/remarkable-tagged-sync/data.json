@@ -1,0 +1,67 @@
+{
+  "deviceToken": null,
+  "primaryTransport": "cloud",
+  "fallbackTransport": null,
+  "ssh": {
+    "host": "10.11.99.1",
+    "port": 22,
+    "privateKey": null,
+    "hostKeyFingerprint": null
+  },
+  "sshHashes": {},
+  "zotero": {
+    "useWeb": false,
+    "apiKey": null,
+    "useLocal": false,
+    "localKeys": {},
+    "folder": "Zotero",
+    "sendOverSsh": false,
+    "sendTag": "to-remarkable",
+    "groups": [],
+    "writeText": true,
+    "addRender": false
+  },
+  "zoteroLinks": {},
+  "vaultSends": {},
+  "vaultSend": {
+    "folder": "Obsidian",
+    "tablet": "auto",
+    "textSize": "normal",
+    "toolbarRight": false,
+    "tabletSeen": null,
+    "tabletSeenAt": null
+  },
+  "tagFolderMap": {},
+  "syncIndex": {
+    "rootHash": null,
+    "rows": {}
+  },
+  "ocrBackend": "ollama",
+  "llmProviders": {},
+  "ocrUnavailableNoticeShown": false,
+  "legacyOcrLossesMarked": false,
+  "autoSync": {
+    "enabled": false,
+    "intervalHours": 6,
+    "autoTranscribeMetered": false
+  },
+  "lastSyncAt": null,
+  "attachmentsFolder": "tagged-sync/attachments",
+  "marginNotes": false,
+  "frontmatter": false,
+  "licence": {
+    "key": null,
+    "activationId": null,
+    "validatedAt": null,
+    "revokedAt": null,
+    "trialStartedAt": null,
+    "trialSignature": null,
+    "trialVault": null,
+    "endedNoticeShown": false
+  },
+  "readwise": {
+    "push": false,
+    "tokenSecret": null
+  },
+  "readwiseBooks": {}
+}

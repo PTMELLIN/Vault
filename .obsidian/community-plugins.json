@@ -3,5 +3,6 @@
   "calendar",
   "periodic-notes",
   "local-vault-agent",
-  "easy-git-sync"
+  "easy-git-sync",
+  "remarkable-tagged-sync"
 ]
