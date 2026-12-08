@@ -1,5 +1,5 @@
 {
-  "deviceToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhdXRoMC11c2VyaWQiOiJnb29nbGUtb2F1dGgyfDEwMzY5NzE2OTAzNDg5MDAwMDMyNSIsImRldmljZS1kZXNjIjoiYnJvd3Nlci1jaHJvbWUiLCJkZXZpY2UtaWQiOiJlMTdjMDFkNy05YWUwLTQyZWItOWRjOC1jNzY4YWFmYjRiMzYiLCJpYXQiOjE3OTY3NTU3MjMsImlzcyI6InJNIFdlYkFwcCIsImp0aSI6ImNrMHRTaC9VZzkwPSIsIm5iZiI6MTc5Njc1NTcyMywic3ViIjoick0gRGV2aWNlIFRva2VuIn0.XUathWf6Z2LcaZ88QpAkhCsWA27S9IlCH8oZgeQKkXs",
+  "deviceToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhdXRoMC11c2VyaWQiOiJnb29nbGUtb2F1dGgyfDEwMzY5NzE2OTAzNDg5MDAwMDMyNSIsImRldmljZS1kZXNjIjoiYnJvd3Nlci1jaHJvbWUiLCJkZXZpY2UtaWQiOiI0NzQ1YjMyNi1mNmU4LTRmMmUtOGU0Zi1hZGY5YTAzNDVhYmIiLCJpYXQiOjE3OTY3NjE3MTQsImlzcyI6InJNIFdlYkFwcCIsImp0aSI6ImNrMHRSRnQ0QXI0PSIsIm5iZiI6MTc5Njc2MTcxNCwic3ViIjoick0gRGV2aWNlIFRva2VuIn0.BpPc-lo_Zw_t9Tq5Z3QGXtJg7QDxDvO8RRKwQYVMvM4",
   "primaryTransport": "cloud",
   "fallbackTransport": null,
   "ssh": {
@@ -45,20 +45,20 @@
         "tag": "lpl",
         "entryHash": "1c9b796a64cc5e06aba0e663829ba6ed19939d04392f3419f965ee96d91a45f4",
         "pageHash": "aabb393c187720ae2103f6fe5f0e83c938260be43b0d3762731353fdb48da74d",
-        "notePath": "LPL Assistant/Lpl — Page 1.md",
+        "notePath": "LPL Assistant/Lpl — Page 1 (lpl).md",
         "status": "active",
-        "syncedAt": "2026-12-08T18:57:21.395Z",
+        "syncedAt": "2026-12-08T20:28:53.696Z",
         "renderVersion": 33,
-        "blockHash": "0c32fb37",
+        "blockHash": "af232443",
         "highlightCount": 0,
-        "noteId": "32a06b64-b8ab-4051-9963-79f44adfcf53",
+        "noteId": "c33a8e7c-f670-441b-9145-e6ddd00f2682",
         "folder": "LPL Assistant"
       }
     }
   },
-  "ocrBackend": "off",
+  "ocrBackend": "ollama",
   "llmProviders": {
-    "off": {}
+    "ollama": {}
   },
   "ocrUnavailableNoticeShown": false,
   "legacyOcrLossesMarked": true,
@@ -67,7 +67,7 @@
     "intervalHours": 6,
     "autoTranscribeMetered": false
   },
-  "lastSyncAt": "2026-12-08T18:57:21.445Z",
+  "lastSyncAt": "2026-12-08T20:28:53.713Z",
   "attachmentsFolder": "tagged-sync/attachments",
   "marginNotes": false,
   "frontmatter": false,
