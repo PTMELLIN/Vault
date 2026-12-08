@@ -166,6 +166,16 @@
               "icon": "lucide-list",
               "title": "Outline"
             }
+          },
+          {
+            "id": "65abd14c6717f3fc",
+            "type": "leaf",
+            "state": {
+              "type": "calendar",
+              "state": {},
+              "icon": "calendar-with-checkmark",
+              "title": "Calendar"
+            }
           }
         ]
       }
@@ -175,6 +185,8 @@
   },
   "left-ribbon": {
     "hiddenItems": {
+      "local-vault-agent:Open Local Vault Agent": false,
+      "easy-git-sync:Syncing with PTMELLIN/Vault on GitHub": false,
       "switcher:Open quick switcher": false,
       "graph:Open graph view": false,
       "canvas:Create new canvas": false,
@@ -182,9 +194,8 @@
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
       "bases:Create new base": false,
-      "easy-git:Easy Git: sync menu": false,
-      "easy-git-sync:Not connected": false,
-      "audio-recorder:Start/stop recording": false
+      "audio-recorder:Start/stop recording": false,
+      "easy-git:Easy Git: sync menu": false
     }
   },
   "active": "ca64ee9385c73969",
