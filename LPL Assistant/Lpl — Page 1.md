@@ -3,4 +3,6 @@
 
 ![[tagged-sync/attachments/f00db3ee-1b86-47e6-81c3-268b5a2d4495-205ecc58-f556-4273-9a66-e68374ce9f95.pdf]]
 
+## Transcript
+> [!warning] Could not read this page
 <!-- tagged-sync:end -->
