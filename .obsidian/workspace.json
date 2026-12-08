@@ -8,61 +8,20 @@
         "type": "tabs",
         "children": [
           {
-            "id": "3cd8645caebd4fda",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Tracker Inbox/Start Here.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Start Here"
-            }
-          },
-          {
-            "id": "69a5b07e68639856",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "file:e:/Desktop/obsidian-adoption-use-cases-guide.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "obsidian-adoption-use-cases-guide"
-            }
-          },
-          {
-            "id": "286e3dddfc404dda",
-            "type": "leaf",
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "LPL Assistant/Branch Office Security Policy.pdf"
-              },
-              "icon": "lucide-file-text",
-              "title": "Branch Office Security Policy"
-            }
-          },
-          {
             "id": "7f5a78e0124ec234",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "LPL Assistant/Lpl — Page 1.md",
+                "file": "Templates/Template - Tracker Inbound.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Lpl — Page 1"
+              "title": "Template - Tracker Inbound"
             }
           }
-        ],
-        "currentTab": 3
+        ]
       }
     ],
     "direction": "vertical"
@@ -254,6 +213,9 @@
   },
   "active": "7f5a78e0124ec234",
   "lastOpenFiles": [
+    "Templates/Template - Contact.md",
+    "Templates/Template - Company.md",
+    "Templates/99 Template - App Note.md",
     "LPL Assistant/Lpl — Page 1.md",
     "LPL Assistant/Lpl — Page 1.md",
     "LPL Assistant/Branch Office Security Policy Summary.md",
@@ -284,9 +246,6 @@
     "Tracking - Tracker.md",
     "Tests - Diagnostic scripts.md",
     "Script runner - Claude Script Runner.md",
-    "Older - Archive.md",
-    "Prompts - Project context.md",
-    "Future potential changes to projects.md",
-    "Planning/Plan - Tracker.md"
+    "Older - Archive.md"
   ]
 }
