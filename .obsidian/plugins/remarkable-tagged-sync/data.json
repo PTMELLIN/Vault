@@ -29,13 +29,13 @@
     "textSize": "normal",
     "toolbarRight": false,
     "tabletSeen": "rm12",
-    "tabletSeenAt": "2026-12-09T15:11:40.183Z"
+    "tabletSeenAt": "2026-12-09T15:15:53.030Z"
   },
   "tagFolderMap": {
     "lpl": "LPL Assistant"
   },
   "syncIndex": {
-    "rootHash": "30c826215e44943b68fcc0b4b11fca33d11c1ed535b92d257ec4d36183670d34",
+    "rootHash": "f20a75364e9526bab77e01aa1b27fee63224280a80ba990979012316a21cc90c",
     "mappings": "3:[[\"lpl\",\"LPL Assistant\"]]",
     "rows": {
       "f00db3ee-1b86-47e6-81c3-268b5a2d4495:205ecc58-f556-4273-9a66-e68374ce9f95:lpl": {
@@ -43,7 +43,7 @@
         "docId": "f00db3ee-1b86-47e6-81c3-268b5a2d4495",
         "pageId": "205ecc58-f556-4273-9a66-e68374ce9f95",
         "tag": "lpl",
-        "entryHash": "95589896be34f4b57f276a60e99503626586be97282c8d64a3e6015254c12156",
+        "entryHash": "790ab433e4c4bca5c11b81f1848d3c1e822eefb38793a357f51646f671003767",
         "pageHash": "aabb393c187720ae2103f6fe5f0e83c938260be43b0d3762731353fdb48da74d",
         "notePath": "LPL Assistant/Lpl — Page 1.md",
         "status": "active",
@@ -52,6 +52,54 @@
         "blockHash": "af232443",
         "highlightCount": 0,
         "noteId": "c33a8e7c-f670-441b-9145-e6ddd00f2682",
+        "folder": "LPL Assistant"
+      },
+      "f00db3ee-1b86-47e6-81c3-268b5a2d4495:c302b538-a3de-419f-b001-c238497eab3f:lpl": {
+        "syncKey": "f00db3ee-1b86-47e6-81c3-268b5a2d4495:c302b538-a3de-419f-b001-c238497eab3f:lpl",
+        "docId": "f00db3ee-1b86-47e6-81c3-268b5a2d4495",
+        "pageId": "c302b538-a3de-419f-b001-c238497eab3f",
+        "tag": "lpl",
+        "entryHash": "790ab433e4c4bca5c11b81f1848d3c1e822eefb38793a357f51646f671003767",
+        "pageHash": "a161f55cf682cb9a1b2af1d0d00653b955a0da4f4d678b50dce97abc470275a7",
+        "notePath": "LPL Assistant/Lpl — Page 3.md",
+        "status": "active",
+        "syncedAt": "2026-12-09T15:18:11.045Z",
+        "renderVersion": 33,
+        "blockHash": "b5b0e89b",
+        "highlightCount": 0,
+        "noteId": "f5acb12b-b2ba-459b-9ee4-a9344ba36049",
+        "folder": "LPL Assistant"
+      },
+      "f00db3ee-1b86-47e6-81c3-268b5a2d4495:8516047b-c407-46a4-877c-6fff458b1ac4:lpl": {
+        "syncKey": "f00db3ee-1b86-47e6-81c3-268b5a2d4495:8516047b-c407-46a4-877c-6fff458b1ac4:lpl",
+        "docId": "f00db3ee-1b86-47e6-81c3-268b5a2d4495",
+        "pageId": "8516047b-c407-46a4-877c-6fff458b1ac4",
+        "tag": "lpl",
+        "entryHash": "790ab433e4c4bca5c11b81f1848d3c1e822eefb38793a357f51646f671003767",
+        "pageHash": "68c8f459d40f9632e94011b2f9bf378d361807e7428328b1e65b0e2d8946d866",
+        "notePath": "LPL Assistant/Lpl — Page 2.md",
+        "status": "active",
+        "syncedAt": "2026-12-09T15:18:11.525Z",
+        "renderVersion": 33,
+        "blockHash": "292fe00d",
+        "highlightCount": 0,
+        "noteId": "9f737fb2-8d33-4830-916c-0090576daced",
+        "folder": "LPL Assistant"
+      },
+      "f00db3ee-1b86-47e6-81c3-268b5a2d4495:84d5e11b-293c-4847-9f3c-778270357aaa:lpl": {
+        "syncKey": "f00db3ee-1b86-47e6-81c3-268b5a2d4495:84d5e11b-293c-4847-9f3c-778270357aaa:lpl",
+        "docId": "f00db3ee-1b86-47e6-81c3-268b5a2d4495",
+        "pageId": "84d5e11b-293c-4847-9f3c-778270357aaa",
+        "tag": "lpl",
+        "entryHash": "790ab433e4c4bca5c11b81f1848d3c1e822eefb38793a357f51646f671003767",
+        "pageHash": "38d46be9473ea14f2a51185006d2c9c47d5478b50dfb623bec8c0989dbd7686d",
+        "notePath": "LPL Assistant/Lpl — Page 4.md",
+        "status": "active",
+        "syncedAt": "2026-12-09T15:18:11.729Z",
+        "renderVersion": 33,
+        "blockHash": "03922430",
+        "highlightCount": 0,
+        "noteId": "a6a99656-ae1c-4454-8cb6-d70eeb719896",
         "folder": "LPL Assistant"
       }
     }
@@ -67,7 +115,7 @@
     "intervalHours": 6,
     "autoTranscribeMetered": false
   },
-  "lastSyncAt": "2026-12-09T15:13:51.051Z",
+  "lastSyncAt": "2026-12-09T15:18:11.777Z",
   "attachmentsFolder": "tagged-sync/attachments",
   "marginNotes": false,
   "frontmatter": false,
