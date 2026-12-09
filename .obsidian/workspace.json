@@ -20,8 +20,21 @@
               "icon": "lucide-file",
               "title": "Lpl — Page 1"
             }
+          },
+          {
+            "id": "ff53db324fba86d8",
+            "type": "leaf",
+            "state": {
+              "type": "pdf",
+              "state": {
+                "file": "file:E:/Desktop/AI/Vault/tagged-sync/attachments/f00db3ee-1b86-47e6-81c3-268b5a2d4495-205ecc58-f556-4273-9a66-e68374ce9f95.pdf"
+              },
+              "icon": "lucide-file-text",
+              "title": "f00db3ee-1b86-47e6-81c3-268b5a2d4495-205ecc58-f556-4273-9a66-e68374ce9f95"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -199,6 +212,8 @@
   },
   "left-ribbon": {
     "hiddenItems": {
+      "audio-recorder:Start/stop recording": false,
+      "easy-git-sync:Syncing with PTMELLIN/Vault on GitHub": false,
       "switcher:Open quick switcher": false,
       "graph:Open graph view": false,
       "canvas:Create new canvas": false,
@@ -207,12 +222,10 @@
       "command-palette:Open command palette": false,
       "bases:Create new base": false,
       "local-vault-agent:Open Local Vault Agent": false,
-      "easy-git:Easy Git: sync menu": false,
-      "easy-git-sync:Not connected": false,
       "copy-for-email:Copy for email and chat (selection or note)": false
     }
   },
-  "active": "7f5a78e0124ec234",
+  "active": "ff53db324fba86d8",
   "lastOpenFiles": [
     "LPL Assistant/Meetings/Recap Meeting.md",
     "README.md",
