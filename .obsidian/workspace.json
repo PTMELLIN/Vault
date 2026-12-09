@@ -25,12 +25,14 @@
             "id": "ff53db324fba86d8",
             "type": "leaf",
             "state": {
-              "type": "pdf",
+              "type": "markdown",
               "state": {
-                "file": "file:E:/Desktop/AI/Vault/tagged-sync/attachments/f00db3ee-1b86-47e6-81c3-268b5a2d4495-205ecc58-f556-4273-9a66-e68374ce9f95.pdf"
+                "file": "LPL Assistant/Meetings/Recap Meeting.md",
+                "mode": "preview",
+                "source": false
               },
-              "icon": "lucide-file-text",
-              "title": "f00db3ee-1b86-47e6-81c3-268b5a2d4495-205ecc58-f556-4273-9a66-e68374ce9f95"
+              "icon": "lucide-file",
+              "title": "Recap Meeting"
             }
           }
         ],
@@ -227,6 +229,7 @@
   },
   "active": "ff53db324fba86d8",
   "lastOpenFiles": [
+    "file:E:/Desktop/AI/Vault/tagged-sync/attachments/f00db3ee-1b86-47e6-81c3-268b5a2d4495-205ecc58-f556-4273-9a66-e68374ce9f95.pdf",
     "LPL Assistant/Meetings/Recap Meeting.md",
     "README.md",
     "LPL Assistant/Lpl — Page 1.md",
@@ -260,7 +263,6 @@
     "chatg.md",
     "ChatGPT_MD/agents",
     "ChatGPT_MD",
-    "local llm.md",
-    "Tracking - Tracker.md"
+    "local llm.md"
   ]
 }

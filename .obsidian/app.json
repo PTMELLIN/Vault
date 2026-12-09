@@ -2,5 +2,12 @@
   "alwaysUpdateLinks": true,
   "attachmentFolderPath": "./Attachments",
   "promptDelete": false,
-  "userIgnoreFilters": null
+  "userIgnoreFilters": null,
+  "pdfExportSettings": {
+    "includeName": true,
+    "pageSize": "Letter",
+    "landscape": false,
+    "margin": "0",
+    "downscalePercent": 100
+  }
 }
