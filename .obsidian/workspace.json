@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Welcome.md",
+                "file": "LPL Assistant/Meetings/Recap Meeting.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Welcome"
+              "title": "Recap Meeting"
             }
           }
         ],
@@ -230,6 +230,7 @@
   },
   "active": "ff53db324fba86d8",
   "lastOpenFiles": [
+    "Welcome.md",
     "README.md",
     "LPL Assistant/Meetings/Recap Meeting.md",
     "file:E:/Desktop/AI/Vault/tagged-sync/attachments/f00db3ee-1b86-47e6-81c3-268b5a2d4495-205ecc58-f556-4273-9a66-e68374ce9f95.pdf",
@@ -245,7 +246,6 @@
     "tagged-sync/attachments",
     "tagged-sync",
     "Notes/Lane.md",
-    "Welcome.md",
     "LPL Assistant/Untitled.md",
     "LPL Assistant/Branch Office Security Policy.pdf",
     "AGENT.md",
